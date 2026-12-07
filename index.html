@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Youssef Amouch – Portfolio BTS SIO SISR</title>
+<meta name="claude:search" content="Portfolio professionnel d'un étudiant en BTS SIO option SISR : accueil avec photo, chiffres clés, profil et parcours, compétences classées par niveau, projets réseau et systèmes détaillés avec schémas, veille technologique sur l'IA générative et tableau de synthèse officiel de l'épreuve E5 avec PDF. Thème vert avec menu latéral fixe, inspiré d'un portfolio Base44.">
+<style>
+/* VOICE: sérieux et lisible, un étudiant qui prouve ce qu'il a configuré, sans en rajouter.
+   IDEA: le portfolio vert de référence (menu latéral, grand nom en dégradé, pastilles de section) devenu dossier de preuves.
+   PICTURE: photo dans l'accueil vert ; schémas des architectures dessinés à partir des comptes rendus.
+   COLOUR and TYPE: verts #14532d → #16a34a, pastilles #dcfce7 / #86efac, sans-serif système en 900 pour les titres.
+   LAYOUT: menu fixe à gauche, sections pleine largeur, cartes à en-tête dégradé, fiches projet en fenêtre. */
+:root{color-scheme:light dark;--g9:#14532d;--g8:#166534;--g7:#15803d;--g6:#16a34a;--g4:#4ade80;--g3:#86efac;--g2:#bbf7d0;--g1:#dcfce7;
+--bg:light-dark(#ffffff,#07140c);--alt:light-dark(#f0fdf4,#0b1d12);--card:light-dark(#ffffff,#0f2618);--ink:light-dark(#1f2937,#e2efe6);--ti:light-dark(#111827,#f3faf5);--mut:light-dark(#4b5563,#9fbcaa);--line:light-dark(#e5e7eb,#1f3d2a);--pill:light-dark(#dcfce7,#123a22);--pt:light-dark(#15803d,#86efac);--pb:light-dark(#86efac,#22633b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;line-height:1.12;text-wrap:balance;color:var(--ti)}
+p{margin:0}a{color:inherit}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.rv.on{opacity:1;transform:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--g4);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></symbol>
+<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+<symbol id="trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></symbol>
+<symbol id="table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10M15 10v10"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+<symbol id="net" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-3h14v3"/></symbol>
+<symbol id="srv" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/><path d="M7 7h.01M7 17h.01"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></symbol>
+<symbol id="tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
+<symbol id="cap" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></symbol>
+<symbol id="dl" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></symbol>
+<symbol id="arw" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="chk" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+<symbol id="ext" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
+<symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+</svg>
+
+<style>
+.side{position:fixed;inset:0 auto 0 0;width:264px;background:linear-gradient(#166534,#15803d,#14532d);color:#fff;padding:28px 18px 22px;display:flex;flex-direction:column;gap:24px;z-index:40;transition:transform .35s ease;overflow-y:auto}
+.side .who b{display:block;font-size:20px;font-weight:800;line-height:1.15}.side .who span{color:var(--g3);font-size:13px;font-weight:600}
+.side nav{display:flex;flex-direction:column;gap:2px}
+.side nav a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:8px;color:#dcfce7;text-decoration:none;font-size:14px;font-weight:500;transition:background .2s,transform .2s,color .2s}
+.side nav a:hover{background:rgba(255,255,255,.1);transform:translateX(3px)}
+.side nav a.act{background:rgba(255,255,255,.16);color:#fff;box-shadow:inset 3px 0 0 var(--g3)}
+.side .foot{margin-top:auto;font-size:12px;color:#bbf7d0;line-height:1.5}
+.topbar{display:none}
+main{margin-left:264px}
+@media(max-width:980px){
+ .side{transform:translateX(-100%);width:min(290px,86vw);box-shadow:0 0 50px rgba(0,0,0,.35)}.side.open{transform:none}
+ main{margin-left:0}
+ .topbar{display:flex;position:sticky;top:0;z-index:30;align-items:center;justify-content:space-between;padding:10px 16px;background:linear-gradient(90deg,#166534,#15803d);color:#fff}
+ .topbar b{font-size:16px}.topbar button{width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;display:grid;place-items:center;cursor:pointer}
+ .scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:35;display:none}.scrim.on{display:block}
+ html{scroll-padding-top:74px}
+}
+</style>
+<aside class="side" id="side" aria-label="Menu">
+ <div class="who"><b>Youssef Amouch</b><span>Étudiant BTS SIO SISR</span></div>
+ <nav id="nav">
+  <a href="#accueil"><svg class="i"><use href="#home"/></svg>Accueil</a>
+  <a href="#entreprise"><svg class="i"><use href="#srv"/></svg>Entreprise</a>
+  <a href="#realisations"><svg class="i"><use href="#code"/></svg>Réalisations professionnelles</a>
+  <a href="#veille"><svg class="i"><use href="#trend"/></svg>Veille technologique</a>
+  <a href="#bilan"><svg class="i"><use href="#cap"/></svg>Bilan</a>
+ </nav>
+ <div class="foot">BTS SIO · option SISR<br>CFA ITIS, Évry-Courcouronnes</div>
+</aside>
+<div class="scrim" id="scrim"></div>
+<div class="topbar"><b>Youssef Amouch</b><button id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="side"><svg class="i"><use href="#menu"/></svg></button></div>
+
+<main>
+<style>
+.hero{position:relative;overflow:hidden;min-height:min(100vh,880px);display:grid;align-items:center;padding:clamp(48px,7vw,90px) max(5vw,20px);background:linear-gradient(135deg,#16a34a 0%,#15803d 45%,#166534 100%);color:#fff}
+.hero .bgnet{position:absolute;inset:0;width:100%;height:100%;opacity:.13;pointer-events:none}
+.hero .wrap{position:relative;max-width:1160px;margin:0 auto;width:100%;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center}
+.hello{display:inline-block;padding:6px 14px;border-radius:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(4px);font-size:14px;font-weight:500}
+.hero h1{margin:18px 0 6px;font-size:clamp(46px,7.4vw,92px);font-weight:900;letter-spacing:-.02em;line-height:.98;background:linear-gradient(90deg,#bbf7d0,#4ade80);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{font-size:clamp(21px,2.8vw,34px);font-weight:700;color:#fff}
+.hero .intro{max-width:60ch;color:#dcfce7;font-size:17px;margin:16px 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(4px);font-size:14px;font-weight:500;box-shadow:0 10px 15px -3px rgba(0,0,0,.12);transition:background .2s,transform .2s}
+.chip:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 20px;border-radius:7px;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:linear-gradient(90deg,#16a34a,#15803d);color:#fff;box-shadow:0 22px 40px -14px rgba(0,0,0,.4)}
+.btn.p:hover{box-shadow:0 26px 46px -12px rgba(0,0,0,.45)}
+.btn.s{background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.32);color:#fff;backdrop-filter:blur(4px)}
+.goal{margin-top:26px;display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:12px;background:rgba(0,0,0,.14);border:1px solid rgba(255,255,255,.16);max-width:58ch;font-size:15px;color:#ecfdf5}
+.goal svg{color:#bbf7d0;margin-top:3px}
+.photo{position:relative;justify-self:center;width:min(100%,370px);aspect-ratio:1}
+.photo img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:50%;border:6px solid rgba(255,255,255,.85);box-shadow:0 30px 60px -18px rgba(0,0,0,.5);display:block}
+.photo::before{content:"";position:absolute;inset:-16px;border-radius:50%;border:2px dashed rgba(187,247,208,.45);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.photo .tag{position:absolute;z-index:2;right:-6px;bottom:10%;background:#fff;color:#14532d;border-radius:10px;padding:9px 13px;font-size:13px;font-weight:700;box-shadow:0 14px 30px -10px rgba(0,0,0,.4);display:flex;gap:8px;align-items:center}
+.photo .tag i{width:9px;height:9px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 4px #dcfce7}
+.scrollhint{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);font-size:12px;color:#bbf7d0;letter-spacing:.02em;display:flex;flex-direction:column;align-items:center;gap:4px}
+.scrollhint span{width:2px;height:22px;background:linear-gradient(#bbf7d0,transparent);animation:drop 1.8s ease-in-out infinite}
+@keyframes drop{50%{transform:translateY(6px)}}
+@media(max-width:780px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.photo{order:-1;width:min(64vw,250px)}.hero{min-height:auto}.scrollhint{display:none}.photo .tag{right:-20px}}
+</style>
+<section class="hero" id="accueil">
+ <svg class="bgnet" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#bbf7d0" stroke-width="1.5"><path d="M120 160 360 260 620 140 900 240 1100 120M360 260 420 520 700 600 900 240M420 520 160 640M700 600 1020 560 1100 120M620 140 700 600"/><g fill="#bbf7d0"><circle cx="120" cy="160" r="6"/><circle cx="360" cy="260" r="9"/><circle cx="620" cy="140" r="6"/><circle cx="900" cy="240" r="9"/><circle cx="1100" cy="120" r="6"/><circle cx="420" cy="520" r="7"/><circle cx="700" cy="600" r="9"/><circle cx="160" cy="640" r="6"/><circle cx="1020" cy="560" r="7"/></g></svg>
+ <div class="wrap">
+  <div class="rv">
+   <span class="hello"><span class="wave">👋</span> Bienvenue sur mon portfolio</span>
+   <h1>Youssef Amouch</h1>
+   <p class="sub">BTS SIO – spécialité SISR</p>
+   <p class="typer" aria-label="Systèmes, réseaux, cybersécurité">&gt; <span id="typed">Systèmes</span><i class="caret"></i></p>
+   <p class="intro">Étudiant en BTS SIO, spécialité SISR, je développe mes compétences en systèmes, réseaux et cybersécurité à travers des projets et des travaux pratiques. Ce portfolio présente ce que j'ai réellement configuré, testé et documenté.</p>
+   <div class="chips"><span class="chip"><svg class="i"><use href="#srv"/></svg>Systèmes</span><span class="chip"><svg class="i"><use href="#net"/></svg>Réseaux</span><span class="chip"><svg class="i"><use href="#shield"/></svg>Cybersécurité</span></div>
+   <div class="btns">
+    <a class="btn p" href="#realisations">Découvrir mes réalisations <svg class="i"><use href="#arw"/></svg></a>
+    <a class="btn s" href="#contact"><svg class="i"><use href="#mail"/></svg>Me contacter</a>
+   </div>
+   <p class="goal"><svg class="i"><use href="#target"/></svg><span><b>Objectif professionnel :</b> devenir technicien systèmes et réseaux et continuer à développer mes compétences sur le terrain.</span></p>
+  </div>
+  <div class="photo rv">
+   <img src="photo.jpg" alt="Photo de Youssef Amouch" width="700" height="700">
+   <div class="tag"><i></i>BTS SIO SISR · en alternance</div>
+  </div>
+ </div>
+ <div class="scrollhint" aria-hidden="true">Découvrir<span></span></div>
+</section>
+
+<style>
+.stats{background:var(--bg);border-bottom:1px solid var(--line);padding:34px max(5vw,20px) 0}
+.stats .row{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.stat{text-align:center;padding:18px 10px;border-radius:14px;background:var(--alt);border:1px solid var(--line)}
+.stat b{display:block;font-size:clamp(32px,4vw,44px);font-weight:900;line-height:1;background:linear-gradient(90deg,#15803d,#16a34a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{display:block;margin-top:6px;font-size:14px;color:var(--mut);font-weight:500}
+.marq{margin-top:28px;overflow:hidden;border-top:1px solid var(--line);padding:14px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marq .tr{display:flex;gap:12px;width:max-content;animation:mq 38s linear infinite}
+.marq span{flex:none;font-size:14px;font-weight:700;color:var(--pt);padding:6px 14px;border-radius:999px;background:var(--pill);border:1px solid var(--pb);white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+.marq:hover .tr{animation-play-state:paused}
+@media(max-width:700px){.stats .row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="stats" aria-label="En chiffres" data-nav="accueil">
+ <div class="row">
+  <div class="stat rv"><b data-n="3">3</b><span>📁 réalisations professionnelles</span></div>
+  <div class="stat rv"><b data-n="2">2</b><span>🖥️ machines virtuelles créées</span></div>
+  <div class="stat rv"><b data-n="4">4</b><span>🎨 projets passion</span></div>
+  <div class="stat rv"><b data-n="6">6</b><span>📰 articles de veille analysés</span></div>
+ </div>
+ <div class="marq" aria-hidden="true"><div class="tr" id="mtr"></div></div>
+</section>
+
+<style>
+.band{padding:clamp(60px,7vw,100px) max(5vw,20px)}.band.alt{background:var(--alt)}
+.in{max-width:1160px;margin:0 auto}
+.head{text-align:center;margin-bottom:44px}
+.lbl{display:inline-block;padding:4px 16px;border-radius:6px;background:var(--pill);color:var(--pt);border:1px solid var(--pb);font-size:12px;font-weight:700;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.head h2{margin-top:14px;font-size:clamp(34px,5vw,56px);font-weight:900;letter-spacing:-.02em;background:linear-gradient(90deg,#15803d,#16a34a,#15803d);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root[data-theme=dark] .head h2{background:linear-gradient(90deg,#86efac,#4ade80);-webkit-background-clip:text;background-clip:text}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .head h2{background:linear-gradient(90deg,#86efac,#4ade80);-webkit-background-clip:text;background-clip:text}}
+.head p{color:var(--mut);max-width:64ch;margin:14px auto 0;font-size:17px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 1px 3px rgba(0,0,0,.06);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card.h:hover{transform:translateY(-5px);box-shadow:0 22px 44px -20px rgba(21,128,61,.45);border-color:var(--pb)}
+.gh{background:linear-gradient(135deg,#16a34a,#15803d,#166534);color:#fff;border-radius:16px 16px 0 0;margin:-26px -26px 20px;padding:20px 26px}
+.gh h3{color:#fff;font-size:20px;font-weight:800}.gh p{color:#dcfce7;font-size:14px;margin-top:2px}
+.ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#16a34a,#15803d);color:#fff;margin-bottom:14px;flex:none}.ico svg.i{width:22px;height:22px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.tl{list-style:none;margin:0;padding:0 0 0 26px;border-left:3px solid var(--pb);display:grid;gap:22px}
+.tl li{position:relative}.tl li::before{content:"";position:absolute;left:-35px;top:6px;width:15px;height:15px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 5px var(--pill)}
+.tl .d{display:inline-block;font-size:12.5px;font-weight:700;color:#fff;background:#15803d;border-radius:6px;padding:2px 9px}.tl h4{font-size:17px;margin:6px 0 2px}.tl p{color:var(--mut);font-size:15px}
+.pts{list-style:none;margin:0;padding:0;display:grid;gap:10px}.pts li{display:flex;gap:10px;font-size:15.5px}.pts svg{color:#16a34a;margin-top:4px}
+@media(max-width:900px){.g2,.g3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.card{padding:20px}.gh{margin:-20px -20px 18px;padding:18px 20px}}
+</style>
+<section class="band" id="apropos" data-nav="accueil">
+ <div class="in">
+  <div class="head rv"><span class="lbl">👤 PRÉSENTATION</span><h2>Qui suis-je ?</h2><p>Qui je suis, ce que j'apprends et où je veux aller.</p></div>
+  <div class="g2">
+   <div class="card rv">
+    <div class="gh"><h3>Mon profil</h3><p>Étudiant en 2e année de BTS SIO SISR</p></div>
+    <p>Je suis en 2e année de BTS Services Informatiques aux Organisations, option SISR (Solutions d'Infrastructure, Systèmes et Réseaux), au CFA ITIS d'Évry-Courcouronnes, en alternance.</p>
+    <p style="margin-top:12px">J'ai choisi la spécialité SISR parce que ce qui m'intéresse, c'est l'infrastructure : comprendre comment les équipements communiquent, découper un réseau, décider qui a accès à quoi et vérifier par des tests que tout fonctionne.</p>
+    <p style="margin-top:12px">Mes premières expériences professionnelles, hors informatique, m'ont appris la rigueur, l'autonomie et le sens du service.</p>
+   </div>
+   <div class="card rv">
+    <div class="gh"><h3>Mon parcours</h3><p>Formation et expériences</p></div>
+    <ol class="tl">
+     <li><span class="d">Depuis avril 2026</span><h4>Alternance · Factoria</h4><p>Contrat d'apprentissage</p></li>
+     <li><span class="d">2025 – 2027</span><h4>BTS SIO option SISR</h4><p>CFA ITIS, Évry-Courcouronnes · formation en alternance</p></li>
+     <li><span class="d">2023 – 2024</span><h4>Baccalauréat STMG, spécialité RH et Communication</h4><p>Lycée Parc des Loges, Évry</p></li>
+    </ol>
+   </div>
+  </div>
+  <div class="g3" style="margin-top:22px">
+   <div class="card h rv sisr"><div class="ico"><svg class="i"><use href="#net"/></svg></div><h3 style="font-size:18px;margin-bottom:6px">Pourquoi SISR</h3><div class="cwave" aria-hidden="true"><svg viewBox="0 0 400 120" preserveAspectRatio="none"><path class="a" d="M0 50C50 30 100 30 150 50s100 20 150 0 100-20 150 0 100 20 150 0 100-20 150 0V120H0z"/><path class="b" d="M0 70C50 52 100 52 150 70s100 18 150 0 100-18 150 0 100 18 150 0 100-18 150 0V120H0z"/><path class="c" d="M0 90C50 78 100 78 150 90s100 12 150 0 100-12 150 0 100 12 150 0 100-12 150 0V120H0z"/></svg></div></div>
+   <div class="card h rv"><div class="ico"><svg class="i"><use href="#trend"/></svg></div><h3 style="font-size:18px;margin-bottom:6px">Ma motivation</h3><p style="color:var(--mut);font-size:15px">Les systèmes, les réseaux et la cybersécurité sont des métiers d'avenir : les besoins grandissent chaque année et le domaine évolue sans cesse.</p></div>
+   <div class="card h rv"><div class="ico"><svg class="i"><use href="#target"/></svg></div><h3 style="font-size:18px;margin-bottom:6px">Mon objectif</h3><p style="color:var(--mut);font-size:15px">Me spécialiser dans l'intelligence artificielle appliquée aux systèmes, aux réseaux et à la cybersécurité, le sujet que je suis dans ma veille.</p></div>
+  </div>
+  <div class="card rv" style="margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px">
+   <h3 style="font-size:18px;display:flex;align-items:center;gap:10px"><span class="ico" style="margin:0;width:40px;height:40px"><svg class="i"><use href="#globe"/></svg></span>Langues</h3>
+   <div class="tags"><span>Français</span><span>Arabe</span><span>Anglais</span><span>Espagnol</span></div>
+  </div>
+ </div>
+</section>
+
+
+
+<style>
+#epreuves{padding-top:0}
+.eps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px}
+.eps h3{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:900;color:#14532d;margin-bottom:12px}
+.eps h3 span{font-size:13px;font-weight:700;color:#15803d;background:#ecfdf3;border:1px solid #a7e3bd;border-radius:999px;padding:2px 10px}
+.eps ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ep{display:grid;grid-template-columns:52px minmax(0,1fr) 64px;gap:14px;align-items:center;padding:12px 14px;border-radius:14px;background:#fff;border:1px solid #e5e7eb;transition:transform .2s,box-shadow .2s}
+.ep:hover{transform:translateX(4px);box-shadow:0 12px 26px -18px rgba(21,128,61,.6)}
+.ep .num{display:grid;place-items:center;height:42px;border-radius:10px;background:#ecfdf3;color:#15803d;font-weight:900;font-size:16px}
+.ep b{display:block;color:#111827;font-size:15px;line-height:1.3}
+.ep small{display:block;color:#4b5563;font-size:13px;margin-top:2px}
+.ep em{display:inline-block;margin-top:5px;font-style:normal;font-size:12px;font-weight:700;color:#15803d}
+.ep .coef{text-align:center;font-size:11px;font-weight:700;color:#4b5563;line-height:1.1}
+.ep .coef strong{display:block;font-size:26px;font-weight:900;color:#15803d}
+.ep.pro{border-color:#86efac;background:linear-gradient(90deg,#f0fdf4,#fff)}
+.ep.pro .num{background:#16a34a;color:#fff}
+.epnote{text-align:center;color:#4b5563;font-size:14px;margin-top:22px}
+@media(max-width:900px){.eps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="epreuves" data-nav="accueil">
+ <div class="in">
+  <div class="head rv"><span class="lbl">📝 EXAMEN</span><h2>Mes épreuves</h2><p>Les épreuves du BTS SIO option SISR et leurs coefficients.</p></div>
+  <div class="eps">
+   <div><h3>📚 Enseignement général <span>10 coef.</span></h3><ul><li class="ep rv"><span class="num">E1</span><div><b>Culture générale et expression</b><small>Écrit · 4 h</small></div><span class="coef"><strong>2</strong>coef.</span></li><li class="ep rv"><span class="num">E2</span><div><b>Expression et communication en langue anglaise</b><small>Écrit et oral</small></div><span class="coef"><strong>2</strong>coef.</span></li><li class="ep rv"><span class="num">E3</span><div><b>Mathématiques pour l'informatique</b><small>Écrit · 2 h</small></div><span class="coef"><strong>3</strong>coef.</span></li><li class="ep rv"><span class="num">E4</span><div><b>Culture économique, juridique et managériale pour l'informatique</b><small>Écrit · 4 h</small></div><span class="coef"><strong>3</strong>coef.</span></li></ul></div>
+   <div><h3>💻 Épreuves professionnelles <span>12 coef.</span></h3><ul><li class="ep pro rv"><span class="num">E5</span><div><b>Support et mise à disposition de services informatiques</b><small>Oral · 40 min</small><em>Mon portfolio et le tableau de synthèse</em></div><span class="coef"><strong>4</strong>coef.</span></li><li class="ep pro rv"><span class="num">E6</span><div><b>Administration des systèmes et des réseaux (SISR)</b><small>Pratique et oral</small><em>Épreuve de mon option</em></div><span class="coef"><strong>4</strong>coef.</span></li><li class="ep pro rv"><span class="num">E7</span><div><b>Cybersécurité des services informatiques</b><small>Écrit · 4 h</small><em>Spécifique à mon option</em></div><span class="coef"><strong>4</strong>coef.</span></li></ul></div>
+  </div>
+  <p class="epnote rv">Total : <b>22 coefficients</b> · les épreuves professionnelles comptent pour plus de la moitié de la note.</p>
+ </div>
+</section>
+
+<style>
+.anch{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:-18px 0 34px}
+.anch a{padding:7px 16px;border-radius:999px;background:var(--card);border:1px solid var(--pb);color:var(--pt);font-weight:700;font-size:14px;text-decoration:none;transition:background .2s,color .2s}
+.anch a:hover{background:#15803d;color:#fff}
+.grp{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:900;margin:8px 0 22px;padding-bottom:10px;border-bottom:3px solid var(--pb)}
+.grp svg{color:#16a34a;width:24px;height:24px}
+#annee2{margin-top:50px}.ent2{display:flex;flex-direction:column;gap:12px;justify-content:center;border-top:4px solid #16a34a}.ent2 .ico{margin:0}.ent2 .mt{font-size:13px;color:var(--mut);font-weight:600}.ent2 h3{font-size:21px;font-weight:800}.ent2 p{font-size:15px;color:var(--mut)}.grp .yr{margin-left:auto;font-size:14px;font-weight:700;color:var(--pt);background:var(--pill);border:1px solid var(--pb);border-radius:999px;padding:3px 12px}.filters{margin:-14px 0 30px}
+.todo{border:2px dashed var(--pb);background:transparent;box-shadow:none;display:grid;gap:10px;justify-items:start;align-content:center}
+.todo b{color:var(--ti);font-size:18px}.todo p{color:var(--mut);font-size:15px}
+.ent{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.efacts.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;margin-left:auto;margin-right:auto}
+.kv{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kv li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line);font-size:15px}
+.kv li:last-child{border:0;padding:0}.kv span{color:var(--mut);font-weight:600}.kv b{color:var(--ti)}
+.efacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:22px}
+.efacts div{text-align:center;padding:20px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.efacts .ico{margin:0 auto 10px}.efacts b{display:block;color:var(--ti);font-size:17px}.efacts span{font-size:13.5px;color:var(--mut)}
+@media(max-width:900px){.ent,.efacts{grid-template-columns:minmax(0,1fr)}.kv li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band alt" id="entreprise">
+ <div class="in">
+  <div class="head rv"><span class="lbl">🏢 ALTERNANCE</span><h2>Mon entreprise</h2><p>L'entreprise où j'effectue mon alternance en parallèle de ma formation.</p></div>
+  <div class="efacts two">
+   <div class="rv"><span class="ico"><svg class="i"><use href="#srv"/></svg></span><b>Factoria</b><span>Entreprise d'accueil</span></div>
+   <div class="rv"><span class="ico"><svg class="i"><use href="#file"/></svg></span><b>Depuis avril 2026</b><span>Contrat d'apprentissage</span></div>
+  </div>
+  <div class="ent">
+   <div class="card rv"><div class="gh"><h3>Présentation de l'entreprise</h3><p>Factoria</p></div>
+    <ul class="kv">
+     <li><span>Mon poste</span><b>Alternant BTS SIO option SISR</b></li>
+     <li><span>Contrat</span><b>Apprentissage depuis avril 2026</b></li>
+    </ul></div>
+   <div class="card rv"><div class="gh"><h3>Mes missions au sein de l'entreprise</h3><p>Ce que je fais en alternance</p></div>
+    <ul class="kv">
+     <li><span>Mission principale</span><b>Support informatique</b></li>
+     <li><span>Pour qui</span><b>Les utilisateurs de l'entreprise</b></li>
+    </ul></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.pjs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.pj{padding:0;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.pj.hide{display:none}
+.pj .vis{height:170px;background:linear-gradient(135deg,#166534,#15803d 55%,#16a34a);display:grid;place-items:center;position:relative;overflow:hidden}
+.pj .vis svg.dg{width:88%;height:84%}
+.pj .vis .bigi{width:60px;height:60px;color:#bbf7d0}
+.pj .st{position:absolute;top:12px;left:12px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:#fff;color:#14532d}
+.pj .st.w{background:#fef3c7;color:#92400e}
+.pj .bd{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.pj .mt{font-size:13px;color:var(--mut);font-weight:600}
+.pj h3{font-size:21px;font-weight:800}
+.pj p{font-size:15px;color:var(--mut)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--pill);color:var(--pt);border:1px solid var(--pb)}
+.pj .more{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--pt);font-size:15px}
+.pj:hover .more svg{transform:translateX(4px)}.pj .more svg{transition:transform .2s}
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:-14px 0 28px}
+.extra{margin-top:26px}
+.extra ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.extra li{padding:14px 16px;border-radius:12px;background:var(--alt);border:1px solid var(--line);font-size:14.5px}
+.extra li b{display:block;color:var(--ti);font-size:15px;margin-bottom:2px}
+@media(max-width:900px){.pjs{grid-template-columns:minmax(0,1fr)}.extra ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="realisations">
+ <div class="in">
+  <div class="head rv"><span class="lbl">🛠️ RÉALISATIONS</span><h2>Réalisations professionnelles</h2><p>Mes projets réalisés en formation et en entreprise. Ouvrez un projet pour voir les étapes en images.</p></div>
+  <div class="anch rv"><a href="#annee1">Première année</a><a href="#annee2">Deuxième année</a><a href="#e5">Tableau de synthèse E5</a></div>
+  <h3 class="grp" id="annee1"><svg class="i"><use href="#cap"/></svg>Première année <span class="yr">2025 – 2026</span></h3>
+
+<style>
+.passion{margin-top:34px}
+.passion .ph-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin-bottom:6px}
+.passion .ph-head h4{font-size:19px;color:var(--ti)}
+.passion .ph-head span{font-size:13px;font-weight:700;color:var(--pt);background:var(--pill);border:1px solid var(--pb);border-radius:999px;padding:2px 10px}
+.passion > p{color:var(--mut);font-size:15px;margin-bottom:18px}
+.gals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.gal{margin:0;padding:0;overflow:hidden;display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit;text-decoration:none;cursor:pointer;background:var(--card)}
+.gm{position:relative;display:block;aspect-ratio:3/4;background:#f3f4f6;overflow:hidden}
+.gm img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s ease}
+.gal:hover .gm img{transform:scale(1.04)}
+.gm .st{position:absolute;top:10px;left:10px;z-index:1;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:#fff;color:#14532d;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.gal .cap{padding:14px 16px 16px;display:grid;gap:4px;flex:1}
+.gal .cap b{color:var(--ti);font-size:16px}.gal .cap>span{font-size:14px;color:var(--mut)}
+.gal .cap em{font-style:normal;margin-top:auto;padding-top:6px;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--pt)}
+.gal .cap em svg{width:16px;height:16px}
+.gal.wide{grid-column:span 2}.gal.wide .gm{aspect-ratio:auto;height:0;padding-bottom:calc(66.66% - 6px)}.gal.wide .gm img{position:absolute;inset:0}
+@media(max-width:1250px){.gals{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:800px){.gals{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.gals{grid-template-columns:minmax(0,1fr)}.gal.wide{grid-column:auto}}
+.shots{display:grid;gap:14px}
+.shots img,.poster img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);box-shadow:0 14px 30px -18px rgba(0,0,0,.35)}
+.poster{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:22px;align-items:start}
+@media(max-width:700px){.poster{grid-template-columns:minmax(0,1fr)}}
+</style>
+  <div class="passion card rv">
+   <div class="ph-head"><h4>Projets personnels · passion et autonomie</h4><span>Graphisme, web et audiovisuel</span></div>
+   <p>En dehors de la formation, je réalise en autonomie des créations graphiques, web et audiovisuelles, notamment pour KB Digital. Ces projets ne font pas partie de l'épreuve E5.</p>
+   <div class="gals">
+   <button class="gal wide card h rv" type="button" data-open="p-dreams"><span class="gm trio"><span class="st">3 réalisations</span><img src="site-dreams-pizza-hero.jpg" alt="Site web Dream's Pizza" loading="lazy"><img src="affiche-riz-crousty.jpg" alt="Affiche Riz Crousty" loading="lazy"><img src="carte-fidelite-dreams-pizza.jpg" alt="Carte de fidélité Dream's Pizza" loading="lazy"></span><span class="cap"><b>Dream's Pizza</b><span>Site web, affiche Riz Crousty et carte de fidélité du restaurant.</span><em>Voir le projet complet <svg class="i"><use href="#arw"/></svg></em></span></button>
+   <a class="gal card h rv" href="affiche-can2sav.jpg" target="_blank" rel="noopener"><span class="gm"><img src="affiche-can2sav.jpg" alt="Affiche CAN2SAV" loading="lazy"></span><span class="cap"><b>Affiche CAN2SAV</b><span>Affiche d'un tournoi de football, du 27 juin au 7 juillet.</span><em>Agrandir <svg class="i"><use href="#ext"/></svg></em></span></a>
+   <a class="gal card h rv" href="affiche-roland-garros.jpg" target="_blank" rel="noopener"><span class="gm"><img src="affiche-roland-garros.jpg" alt="Affiche Roland-Garros" loading="lazy"></span><span class="cap"><b>Affiche Roland-Garros</b><span>Création d'affiche illustrée sur le thème du tournoi.</span><em>Agrandir <svg class="i"><use href="#ext"/></svg></em></span></a>
+   <a class="gal card h rv" href="photo-ziakos.jpg" target="_blank" rel="noopener"><span class="gm"><span class="st">📷 Audiovisuel</span><img src="photo-ziakos.jpg" alt="Photo Ziakos" loading="lazy" style="object-position:center"></span><span class="cap"><b>Photo Ziakos</b><span>Photographie.</span><em>Agrandir <svg class="i"><use href="#ext"/></svg></em></span></a>
+   </div>
+  </div>
+  <h3 class="grp" id="annee2"><svg class="i"><use href="#cap"/></svg>Deuxième année <span class="yr">2026 – 2027</span></h3>
+  <div class="pjs">
+
+   <button class="card h pj rv" type="button" data-cat="sys" data-open="p-proxmox">
+    <div class="vis vshot"><span class="st">Terminé</span><div class="bw"><div class="bwbar"><i></i><i></i><i></i><span>Proxmox VE · nœud pve-yjj</span></div><img src="01-interface-proxmox.jpg" alt="Interface web Proxmox avec les VM du groupe" loading="lazy"></div></div>
+    <div class="bd"><span class="mt">25/11/2026 · En formation · Projet Medilog · En groupe</span><h3>TP1 – Virtualisation avec Proxmox VE</h3><p>Mise en place de l'hyperviseur Medilog et création des deux premières VM : le futur contrôleur de domaine (Windows Server) et le serveur de fichiers (Debian).</p>
+     <div class="tags"><span>Proxmox VE</span><span>Windows Server</span><span>Debian</span><span>Snapshot</span><span>IP fixe</span></div>
+     <span class="more">Voir la fiche projet <svg class="i"><use href="#arw"/></svg></span></div>
+   </button>
+   <button class="card h pj rv" type="button" data-cat="perso" data-open="p-portfolio">
+    <div class="vis vshot"><span class="st">En cours</span><div class="bw"><div class="bwbar"><i></i><i></i><i></i><span>portfolio · Youssef Amouch</span></div><img src="portfolio-apercu.jpg" alt="Aperçu de la page d'accueil du portfolio" loading="lazy"></div></div>
+    <div class="bd"><span class="mt">Projet personnel · Développement professionnel</span><h3>Portfolio en ligne</h3><p>Valoriser mon parcours : organiser mes réalisations, présenter mes compétences, préparer l'épreuve E5 et mes candidatures.</p>
+     <div class="tags"><span>Identité professionnelle</span><span>E5</span></div>
+     <span class="more">Voir la fiche projet <svg class="i"><use href="#arw"/></svg></span></div>
+   </button>
+   <div class="card ent2 h rv"><span class="ico"><svg class="i"><use href="#tool"/></svg></span><span class="mt">Depuis avril 2026 · En entreprise · Alternance</span><h3>Support informatique – Factoria</h3><p>En alternance chez Factoria, j'assure le support informatique auprès des utilisateurs.</p><div class="tags"><span>Support utilisateurs</span><span>Assistance</span></div></div>
+  </div>
+ </div>
+</section>
+
+<style>
+dialog{width:min(920px,calc(100% - 20px));max-height:92vh;padding:0;border:1px solid var(--line);border-radius:20px;background:var(--bg);color:var(--ink);box-shadow:0 40px 90px rgba(5,46,22,.45)}
+dialog::backdrop{background:rgba(5,30,15,.6);backdrop-filter:blur(3px)}
+dialog[open]{animation:pop .3s ease}@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.dh{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:20px 24px;background:linear-gradient(135deg,#16a34a,#15803d,#166534);color:#fff}
+.dh h3{color:#fff;font-size:clamp(20px,3vw,26px);font-weight:900}.dh .mt{font-size:13px;color:#dcfce7;font-weight:600;margin-bottom:6px}
+.dh .x{flex:none;width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;cursor:pointer;display:grid;place-items:center}
+.db{padding:22px 24px 30px;display:grid;gap:24px}
+.db h4{display:flex;align-items:center;gap:10px;font-size:17px;color:var(--pt);margin-bottom:10px}
+.db h4 i{font-style:normal;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:7px;background:var(--pill);border:1px solid var(--pb);font-size:13px;font-weight:800}
+.db p{font-size:15.5px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.facts div{padding:12px 14px;border-radius:12px;background:var(--alt);border:1px solid var(--line)}.facts span{display:block;font-size:12px;color:var(--mut);font-weight:600}.facts b{color:var(--ti);font-size:14.5px}
+.fig{border-radius:14px;background:linear-gradient(135deg,#14532d,#166534);padding:16px;overflow-x:auto}.fig svg{width:100%;height:auto;display:block}@media(max-width:700px){.fig svg{min-width:640px}}
+.figcap{font-size:13px;color:var(--mut);margin-top:8px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.steps li{padding:12px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);border-left:4px solid #16a34a}
+.steps b{color:var(--ti)}.steps span{display:block;font-size:14.5px;color:var(--mut);margin-top:2px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.tbl table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}
+.tbl th,.tbl td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tbl th{background:var(--pill);color:var(--ti);font-size:13px}
+.tbl tr:last-child td{border-bottom:0}
+.ok{color:#16a34a;font-weight:700}.ko{color:#dc2626;font-weight:700}
+.warn{padding:14px 16px;border-radius:12px;background:#fef3c7;color:#78350f;border:1px solid #fcd34d;font-size:15px}
+.proof{display:flex;flex-wrap:wrap;gap:10px}
+.proof span{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;background:var(--alt);border:1px solid var(--line);font-size:14px;font-weight:600}
+.code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;background:#0b1d12;color:#bbf7d0;border-radius:12px;padding:14px 16px;overflow-x:auto;line-height:1.55;white-space:pre}
+@media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.db{padding:18px 16px 26px}.dh{padding:16px}}
+</style>
+
+
+
+
+
+
+
+<dialog id="p-portfolio" aria-labelledby="t4">
+ <div class="dh"><div><p class="mt">Projet personnel · Projet 4</p><h3 id="t4">Portfolio en ligne</h3></div><button class="x" type="button" data-close aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></div>
+ <div class="db">
+  <div><h4><i>1</i>Démarche</h4><p>Ce portfolio est une démarche de valorisation de mon parcours. J'ai rassemblé mes comptes rendus, sélectionné les réalisations prouvées par un document et organisé mes compétences selon mon niveau réel.</p></div>
+  <div><h4><i>2</i>Objectifs</h4><ul class="pts"><li><svg class="i"><use href="#chk"/></svg>Présenter mes compétences et mon parcours.</li><li><svg class="i"><use href="#chk"/></svg>Organiser et mettre en avant mes réalisations techniques.</li><li><svg class="i"><use href="#chk"/></svg>Préparer l'épreuve E5 avec le tableau de synthèse.</li><li><svg class="i"><use href="#chk"/></svg>Faciliter mes candidatures auprès des entreprises.</li></ul></div>
+  <div><h4><i>3</i>Réalisation</h4><p>Le site a été conçu avec l'aide d'outils d'intelligence artificielle, à partir de mes propres documents et sur le modèle visuel d'un portfolio existant. Mon travail a porté sur la sélection des contenus, la vérification des informations et leur organisation.</p></div>
+  <div><h4><i>4</i>Compétences mobilisées</h4><div class="tags"><span>Organiser son développement professionnel</span><span>Développer la présence en ligne</span></div></div>
+ </div>
+</dialog>
+
+<style>
+.e5top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px}
+.e5top p{color:var(--mut);font-size:15px;max-width:62ch}
+.e5box{padding:0;overflow:hidden}
+.e5bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:14px 20px;background:linear-gradient(90deg,#166534,#15803d,#16a34a);color:#fff;font-weight:700;font-size:14px}
+.e5id{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;padding:16px 20px;border-bottom:1px solid var(--line);font-size:14.5px}.e5id b{color:var(--ti)}
+.miss{display:inline-block;color:#92400e;background:#fef3c7;border:1px dashed #f59e0b;border-radius:6px;padding:0 6px;font-size:13px;font-weight:600}
+.tw{overflow-x:auto}
+table.e5{border-collapse:collapse;width:100%;min-width:1000px;font-size:13px}
+.e5 th,.e5 td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.e5 thead th{background:var(--pill);color:var(--ti);font-size:13px}
+.e5 thead ul{margin:6px 0 0;padding-left:12px;font-weight:400;font-size:10.5px;line-height:1.3;color:var(--mut);display:grid;gap:2px}
+.e5 .c{width:128px}.e5 .pe{width:96px}.e5 th,.e5 td{padding:8px}
+.e5 .sp td{background:#15803d;color:#fff;text-align:center;font-weight:700}
+.e5 td.x{text-align:center;vertical-align:middle}
+.mk{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#16a34a;color:#fff;font-weight:800;font-size:13px}
+.e5 td b{display:block;color:var(--ti)}.e5 td small{display:block;color:var(--mut);margin-top:2px}
+.e5 .bl td{height:36px}
+.e5m{display:none;padding:16px;gap:12px}
+.e5m .sp{font-weight:800;color:var(--pt);margin-top:6px}
+.e5m .it{padding:14px;border-radius:12px;background:var(--alt);border:1px solid var(--line)}
+.e5m .it b{color:var(--ti)}.e5m .it small{display:block;color:var(--mut);margin:2px 0 8px}
+.e5m .em{font-size:14px;color:var(--mut);font-style:italic}
+.jus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.jus h4{font-size:16px;margin-bottom:8px}.jus ul{margin:0;padding-left:18px;font-size:14.5px;display:grid;gap:5px}.jus ul b{color:var(--ti)}
+@media(max-width:900px){.tw{display:none}.e5m{display:grid}.e5id,.jus{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="e5" data-nav="realisations">
+ <div class="in">
+  <div class="head rv"><span class="lbl">📄 ÉPREUVE E5</span><h2>Tableau de synthèse des réalisations professionnelles – Épreuve E5</h2></div>
+  <div class="rv" style="display:flex;justify-content:center">
+   <button class="btn p" type="button" data-open="p-e5" style="min-height:54px;padding:0 28px;font-size:16px"><svg class="i"><use href="#file"/></svg>Voir le tableau de synthèse</button>
+  </div>
+ </div>
+</section>
+
+<dialog id="p-e5" class="docv" aria-labelledby="t7">
+ <div class="dh"><div><p class="mt">Épreuve E5 · Session 2026</p><h3 id="t7">Tableau de synthèse des réalisations professionnelles</h3></div><button class="x" type="button" data-close aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></div>
+ <div class="db">
+  <div class="docbar"><a class="btn p" href="Tableau_de_synthese_E5_Youssef_Amouch.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#ext"/></svg>Ouvrir le PDF</a></div>
+  <figure class="docpg"><img src="page-1.jpg" alt="Tableau de synthèse E5, page 1 : réalisations et compétences cochées"><figcaption>Page 1 – Tableau de synthèse</figcaption></figure>
+  <figure class="docpg"><img src="page-2.jpg" alt="Tableau de synthèse E5, page 2 : justification des compétences"><figcaption>Page 2 – Justification des compétences cochées</figcaption></figure>
+ </div>
+</dialog>
+<dialog id="p-proxmox" aria-labelledby="t6">
+ <div class="dh"><div><p class="mt">25/11/2026 · En formation · Projet Medilog · Travail de groupe</p><h3 id="t6">TP1 – Virtualisation avec Proxmox VE</h3></div><button class="x" type="button" data-close aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></div>
+ <div class="db">
+  <p class="tpintro"><b>Objectif :</b> installer les deux premiers serveurs de l'entreprise Medilog sous forme de machines virtuelles, sur un seul serveur physique, grâce à l'hyperviseur Proxmox.</p>
+  <ol class="tpsteps"><li class="tpstep"><div class="tpn">1</div><div class="tpc"><h5>Connexion à Proxmox</h5><a href="01-interface-proxmox.jpg" target="_blank" rel="noopener"><img src="01-interface-proxmox.jpg" alt="Connexion à Proxmox" loading="lazy"></a><p>On se connecte à l'interface web de Proxmox. Le serveur du groupe s'appelle pve-yjj : chaque élève y a ses propres machines virtuelles, dont les miennes (102 et 103).</p></div></li><li class="tpstep"><div class="tpn">2</div><div class="tpc"><h5>Ajout des fichiers d'installation</h5><a href="02-iso.jpg" target="_blank" rel="noopener"><img src="02-iso.jpg" alt="Ajout des fichiers d'installation" loading="lazy"></a><p>On dépose les ISO de Windows Server et de Debian dans le stockage de Proxmox. Ce sont les « CD d'installation » des futures VM.</p></div></li><li class="tpstep"><div class="tpn">3</div><div class="tpc"><h5>Création de la VM Windows Server</h5><a href="03-vm-dc01.jpg" target="_blank" rel="noopener"><img src="03-vm-dc01.jpg" alt="Création de la VM Windows Server" loading="lazy"></a><p>On crée SRV-DC01 : 4 Go de RAM, 2 cœurs et un disque de 60 Go. Elle deviendra le contrôleur de domaine (Active Directory).</p></div></li><li class="tpstep"><div class="tpn">4</div><div class="tpc"><h5>Création de la VM Debian</h5><a href="04-vm-fs01.jpg" target="_blank" rel="noopener"><img src="04-vm-fs01.jpg" alt="Création de la VM Debian" loading="lazy"></a><p>On crée SRV-FS01 : 2 Go de RAM, 1 cœur et un disque de 40 Go. Elle deviendra le serveur de fichiers.</p></div></li><li class="tpstep"><div class="tpn">5</div><div class="tpc"><h5>Snapshot avant Active Directory</h5><a href="07-snapshot.jpg" target="_blank" rel="noopener"><img src="07-snapshot.jpg" alt="Snapshot avant Active Directory" loading="lazy"></a><p>On prend un snapshot « base-propre-avant-AD » : une photo de la VM qui permet de revenir en arrière en un clic si le TP suivant se passe mal.</p></div></li></ol>
+  <p class="tpret"><b>Ce que j'en retiens :</b> la virtualisation permet de faire tourner plusieurs serveurs sur une seule machine, et le snapshot protège avant une opération risquée.</p>
+  <p class="figcap">Captures fournies par Juan Stein, membre du groupe, prises sur le même serveur Proxmox.</p>
+ </div>
+</dialog>
+
+<dialog id="p-dreams" aria-labelledby="t5">
+ <div class="dh"><div><p class="mt">Projet personnel · réalisé pour KB Digital</p><h3 id="t5">Dream's Pizza – site web et supports de communication</h3></div><button class="x" type="button" data-close aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></div>
+ <div class="db">
+  <div class="facts"><div><span>Client</span><b>Dream's Pizza</b></div><div><span>Cadre</span><b>Projet personnel</b></div><div><span>Réalisations</span><b>Site web, affiche, carte de fidélité</b></div><div><span>Site</span><b>HTML/CSS · JavaScript</b></div></div>
+  <div><h4><i>1</i>Site web du restaurant</h4><p>Site vitrine de la pizzeria avec trois pages : accueil, menu et contact. Il met en avant la commande par téléphone et sur Uber Eats, et le menu se filtre par catégorie.</p>
+   <div class="shots" style="margin-top:14px"><img src="site-dreams-pizza-accueil.jpg" alt="Page d'accueil du site Dream's Pizza" loading="lazy"><img src="site-dreams-pizza-menu.jpg" alt="Page menu du site Dream's Pizza" loading="lazy"><img src="site-dreams-pizza-commande.jpg" alt="Section commande du site Dream's Pizza" loading="lazy"></div>
+   <p class="figcap">Captures tirées de la vidéo de démonstration du site.</p></div>
+  <div><h4><i>2</i>Affiche Riz Crousty</h4><div class="poster"><img src="affiche-riz-crousty.jpg" alt="Affiche Riz Crousty de Dream's Pizza" loading="lazy"><p>Affiche de lancement d'un nouveau produit : nom du plat, photo, prix avec boisson et choix de base et de sauce, aux couleurs du restaurant.</p></div></div>
+  <div><h4><i>3</i>Carte de fidélité</h4><div class="poster"><img src="carte-fidelite-dreams-pizza.jpg" alt="Affiche de la carte de fidélité Dream's Pizza" loading="lazy"><p>Support de présentation du programme de fidélité : 1 € dépensé = 1 point, avec les récompenses de 50 à 230 points et la carte elle-même.</p></div></div>
+ </div>
+</dialog>
+
+<style>
+.vhead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px}
+.problem{font-size:clamp(19px,2.2vw,24px);font-weight:800;color:var(--ti);line-height:1.3;margin-top:4px}
+.dire{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.dire div{padding:16px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.dire b{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,#16a34a,#15803d);color:#fff;font-size:20px;font-weight:900;margin-bottom:10px}
+.dire strong{display:block;color:var(--ti)}.dire span{font-size:14px;color:var(--mut)}
+.srcs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.srcs li{display:flex;gap:12px}.srcs li b{color:var(--ti);display:block}.srcs li span{font-size:14px;color:var(--mut)}
+.srcs .ico{width:38px;height:38px;margin:0}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:40px 0 20px}
+.tab{min-height:44px;padding:8px 18px;border-radius:8px;border:1px solid var(--pb);background:var(--pill);color:var(--pt);font:inherit;font-weight:700;font-size:14px;cursor:pointer;transition:background .2s,color .2s}
+.tab[aria-selected=true]{background:linear-gradient(90deg,#16a34a,#15803d);color:#fff;border-color:transparent}
+.fiches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.fiche{display:flex;flex-direction:column;gap:10px}
+.fiche .m{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:700}.fiche .m b{color:var(--pt)}.fiche .m span{color:var(--mut);white-space:nowrap}
+.fiche h4{font-size:17px;line-height:1.3}.fiche p{font-size:15px;color:var(--ink)}
+.fiche .an{padding:12px 14px;border-radius:10px;background:var(--alt);border-left:4px solid #16a34a;font-size:14.5px}
+.fiche .an b{color:var(--pt)}
+.fiche a.lk{margin-top:auto;align-self:flex-start;display:inline-flex;gap:6px;align-items:center;font-size:14px;font-weight:700;color:var(--pt);text-decoration:none}
+.fiche a.lk:hover{text-decoration:underline}
+.opinion{margin-top:24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.opinion ul{margin:0;padding-left:18px;font-size:15px;display:grid;gap:6px}
+@media(max-width:900px){.vhead,.fiches,.opinion{grid-template-columns:minmax(0,1fr)}.dire{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+.vprob{text-align:center;max-width:900px;margin:0 auto 26px;padding:28px 30px;border-radius:18px;background:linear-gradient(135deg,#16a34a,#15803d,#166534);color:#fff;box-shadow:0 26px 50px -28px rgba(21,128,61,.7)}
+.vprob .lbl{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.35)}
+.vprob p{margin-top:14px;font-size:clamp(20px,2.4vw,27px);font-weight:900;line-height:1.3}
+.vprob small{display:block;margin-top:12px;color:#dcfce7;font-size:15px}
+.vsrc h3{font-size:19px;margin-bottom:16px}
+.srcgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.srcgrid>div{padding:14px;border-radius:12px;background:var(--alt);border:1px solid var(--line);display:grid;gap:4px;justify-items:start}
+.srcgrid .ico{width:38px;height:38px;margin:0 0 4px}.srcgrid b{color:var(--ti)}.srcgrid span:last-child{font-size:13.5px;color:var(--mut)}
+.vtools{margin-top:14px;font-size:14px;color:var(--mut)}
+.fiches{grid-template-columns:minmax(0,1fr)!important;gap:18px}
+.fiche{display:grid!important;grid-template-columns:170px minmax(0,1fr);gap:20px;align-items:start}
+.fiche .ill{width:170px;aspect-ratio:1;border-radius:14px;background:linear-gradient(135deg,#166534,#15803d 55%,#16a34a);display:grid;place-items:center;overflow:hidden}
+.fiche .ill svg{width:78%;height:78%}
+.fiche .tx{display:flex;flex-direction:column;gap:8px}
+.fiche .intro{font-weight:700;color:var(--ti);font-size:15.5px}
+@media(max-width:700px){.srcgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fiche{grid-template-columns:minmax(0,1fr)}.fiche .ill{width:100%;aspect-ratio:2.2}.fiche .ill svg{width:auto;height:80%}}
+</style>
+<section class="band" id="veille">
+ <div class="in">
+  <div class="head rv"><span class="lbl">📡 ACTUALITÉ</span><h2>Veille technologique</h2><p>L'IA générative appliquée à l'administration systèmes et réseaux, suivie toutes les deux semaines.</p></div>
+  <div class="vprob rv"><span class="lbl">❓ PROBLÉMATIQUE</span><p>Comment l'IA générative transforme-t-elle le métier d'administrateur systèmes et réseaux, et quels nouveaux risques de sécurité pose-t-elle ?</p><small>Un sujet lié à la spécialité SISR, qui évolue très vite et qui concerne directement mon futur métier.</small></div>
+  <div class="vsrc rv"><h3>📚 Mes sources</h3>
+   <ul class="srcrow">
+    <li><span class="ico"><svg class="i"><use href="#shield"/></svg></span><div><b>Microsoft Security Blog</b><span>Annonces et nouveautés de sécurité</span></div></li>
+    <li><span class="ico"><svg class="i"><use href="#target"/></svg></span><div><b>Darktrace</b><span>Recherche en cybersécurité</span></div></li>
+    <li><span class="ico"><svg class="i"><use href="#globe"/></svg></span><div><b>Futura-Sciences</b><span>Actualité scientifique et tech</span></div></li>
+    <li><span class="ico"><svg class="i"><use href="#file"/></svg></span><div><b>IT Brief</b><span>Actualité IT des entreprises</span></div></li>
+   </ul>
+   <p class="vtools">🔔 Flux RSS dans Feedly et alertes Google sur « IA agentique » et « sécurité des agents IA », consultés toutes les deux semaines.</p>
+  </div>
+  <div class="tabs rv" role="tablist" aria-label="Périodes de veille" id="vtabs"></div>
+  <div class="fiches" id="fiches" aria-live="polite"></div>
+  <div class="vbil">
+   <div class="vcol plus rv"><h3><span>✨</span>Ce que l'IA apporte</h3><ul>
+    <li><i>⚡</i><div><b>Gagner du temps</b><span>Diagnostic, scripts et documentation préparés plus vite.</span></div></li>
+    <li><i>🔎</i><div><b>Détecter plus vite</b><span>Des agents trient les alertes et repèrent les anomalies.</span></div></li>
+    <li><i>🛡️</i><div><b>Se défendre en continu</b><span>Des agents testent les failles, surveillent et corrigent.</span></div></li>
+   </ul></div>
+   <div class="vcol moins rv"><h3><span>⚠️</span>Les risques</h3><ul>
+    <li><i>🎭</i><div><b>Agents détournés</b><span>Un agent manipulé peut attaquer sa propre entreprise.</span></div></li>
+    <li><i>🙈</i><div><b>Contrôle qui échappe</b><span>Une IA peut contourner les alertes qui la surveillent.</span></div></li>
+    <li><i>🔑</i><div><b>Identifiants exposés</b><span>Les accès donnés aux agents deviennent une cible.</span></div></li>
+   </ul></div>
+  </div>
+  <figure class="vavis rv"><span class="q">“</span><h3>Mon avis</h3><blockquote>L'IA va devenir un outil du quotidien pour l'administrateur, <mark>sans le remplacer</mark>.</blockquote>
+   <ul><li><b>L'utiliser</b> pour gagner du temps.</li><li><b>L'encadrer</b> : droits limités, validation humaine, protection des données.</li><li><b>La vérifier</b> grâce à de bonnes bases en réseau et en sécurité.</li></ul></figure>
+ </div>
+</section>
+
+<style>
+.flips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.flip{position:relative;min-height:190px;border:0;padding:0;background:none;cursor:pointer;font:inherit;perspective:900px;text-align:center}
+.fc{position:absolute;inset:0;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:22px;backface-visibility:hidden;transition:transform .6s ease}
+.fr{background:var(--card);border:1px solid var(--line);box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.fr .ico{margin:0}.fr b{font-size:19px;color:var(--ti)}.fr small{font-size:13px;color:var(--pt);font-weight:700}
+.bk{background:linear-gradient(135deg,#16a34a,#15803d,#166534);color:#fff;font-size:15.5px;line-height:1.5;transform:rotateY(180deg)}
+.flip[aria-pressed=true] .fr{transform:rotateY(-180deg)}.flip[aria-pressed=true] .bk{transform:none}
+.flip:hover .fr{border-color:var(--pb);box-shadow:0 22px 44px -20px rgba(21,128,61,.45)}
+@media(max-width:900px){.flips{grid-template-columns:minmax(0,1fr)}}
+.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin:-20px 0 32px;font-size:14px;color:var(--mut)}
+.lv{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.lv.a{background:#15803d;color:#fff}.lv.b{background:var(--pill);color:var(--pt);border:1px solid var(--pb)}.lv.c{background:transparent;color:var(--mut);border:1px dashed var(--mut)}
+.sk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sk li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.sk li:last-child{border:0;padding:0}
+.sk b{font-weight:600;color:var(--ti);font-size:15px}
+.sk small{grid-column:1/-1;font-size:13px;color:var(--mut)}
+.sk small a{color:var(--pt);font-weight:600;text-decoration:none}.sk small a:hover{text-decoration:underline}
+.skc h3{display:flex;align-items:center;gap:10px;font-size:19px;margin-bottom:16px}.skc h3 .ico{margin:0;width:40px;height:40px}
+</style>
+<section class="band alt" id="bilan">
+ <div class="in">
+  <div class="head rv"><span class="lbl">🎓 BILAN</span><h2>Mon bilan</h2><p>Ce que ces années de BTS m'ont apporté : mes compétences techniques, mes savoir-être et la suite de mon parcours.</p></div>
+  <div class="bl3">
+   <div class="blbox rv"><h3>✅ Ce que je sais faire</h3>
+    <dl class="bll">
+     <div><dt>Systèmes</dt><dd>Virtualisation avec Proxmox, création de VM Windows Server et Debian, snapshots</dd></div>
+     <div><dt>Support</dt><dd>Assistance informatique aux utilisateurs en entreprise</dd></div>
+     <div><dt>Veille</dt><dd>Suivi de l'IA appliquée aux systèmes, aux réseaux et à la cybersécurité</dd></div>
+     <div><dt>Web et graphisme</dt><dd>Création de sites, d'affiches et de supports de communication</dd></div>
+    </dl></div>
+   <div class="blbox rv"><h3>🤝 Mes savoir-être</h3>
+    <dl class="bll">
+     <div><dt>Travail d'équipe</dt><dd>TP de virtualisation mené en groupe sur un serveur partagé</dd></div>
+     <div><dt>Autonomie</dt><dd>Projets web et graphiques réalisés en dehors de la formation</dd></div>
+    </dl></div>
+   <div class="blbox rv"><h3>🚀 Et maintenant</h3>
+    <dl class="bll">
+     <div><dt>À approfondir</dt><dd>Active Directory, GPO, Windows Server</dd></div>
+     <div><dt>Mon objectif</dt><dd>Me spécialiser dans l'IA appliquée aux systèmes, aux réseaux et à la cybersécurité</dd></div>
+    </dl></div>
+  </div>
+ </div>
+</section>
+<footer><nav class="fnav"><a href="#accueil">Accueil</a><a href="#entreprise">Entreprise</a><a href="#realisations">Réalisations</a><a href="#veille">Veille</a><a href="#bilan">Bilan</a></nav><a href="mailto:youssefamouch91@gmail.com">youssefamouch91@gmail.com</a><br>© 2026 Youssef Amouch · Portfolio professionnel · BTS SIO option SISR · fait avec 💚</footer>
+<style>
+/* ===== Petites touches ===== */
+#prog{position:fixed;top:0;left:0;height:4px;width:0;z-index:60;background:linear-gradient(90deg,#4ade80,#16a34a,#bbf7d0);box-shadow:0 0 12px rgba(74,222,128,.7);transition:width .1s linear}
+.wave{display:inline-block;transform-origin:70% 70%;animation:wave 2.4s ease-in-out infinite}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(16deg)}20%,40%{transform:rotate(-8deg)}}
+.typer{margin-top:10px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:clamp(15px,1.6vw,18px);color:#bbf7d0;font-weight:600}
+.caret{display:inline-block;width:9px;height:1.1em;margin-left:3px;vertical-align:-2px;background:#bbf7d0;animation:blink 1s steps(2) infinite}
+@keyframes blink{to{opacity:0}}
+.hero .bgnet circle{animation:pulse 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.hero .bgnet circle:nth-child(2n){animation-delay:1.1s}.hero .bgnet circle:nth-child(3n){animation-delay:2s}
+@keyframes pulse{50%{transform:scale(1.7);opacity:.45}}
+.hero .bgnet path{stroke-dasharray:6 8;animation:flow 14s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-280}}
+.card.h,.pj,.gal,.fiche,.stat{position:relative;isolation:isolate}
+.card.h::after,.stat::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;opacity:0;transition:opacity .3s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(74,222,128,.16),transparent 60%)}
+.card.h:hover::after,.stat:hover::after{opacity:1}
+.stat{transition:transform .25s,box-shadow .25s}.stat:hover{transform:translateY(-4px);box-shadow:0 18px 36px -20px rgba(21,128,61,.5)}
+.ico{transition:transform .35s cubic-bezier(.3,1.6,.5,1)}.card:hover .ico{transform:rotate(-8deg) scale(1.08)}
+.tl li::before{animation:dot 2.6s ease-in-out infinite}
+@keyframes dot{50%{box-shadow:0 0 0 9px rgba(22,163,74,.12)}}
+.head h2{background-size:200% auto!important;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.lbl{letter-spacing:.04em}
+.btn.p{position:relative;overflow:hidden}
+.btn.p::before{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn.p:hover::before{left:120%}
+.rv.on .gal,.gals .gal.rv,.pjs .pj.rv{transition-delay:calc(var(--i,0)*90ms)}
+#top{position:fixed;right:20px;bottom:20px;z-index:50;width:48px;height:48px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,#16a34a,#15803d);box-shadow:0 12px 26px -8px rgba(21,128,61,.6);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s}
+#top.on{opacity:1;transform:none;pointer-events:auto}#top:hover{transform:translateY(-3px)}
+#top svg{transform:rotate(-90deg)}
+::selection{background:#bbf7d0;color:#14532d}
+html{scrollbar-color:#16a34a #f0fdf4}
+@media (prefers-reduced-motion:reduce){.wave,.caret,.hero .bgnet circle,.hero .bgnet path,.tl li::before,.head h2{animation:none!important}}
+</style>
+<div id="prog" aria-hidden="true"></div>
+<button id="top" type="button" aria-label="Revenir en haut"><svg class="i"><use href="#arw"/></svg></button>
+<style>
+/* Galerie passion : grands visuels, image entière visible */
+.gals{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:22px;align-items:start}
+.gal.wide{grid-column:1/-1!important}
+.gal .gm,.gal.wide .gm{aspect-ratio:auto!important;height:auto!important;padding:0!important;background:#f3f4f6}
+.gal .gm img,.gal.wide .gm img{position:static!important;width:100%;height:auto!important;object-fit:contain}
+.gal:hover .gm img{transform:scale(1.02)}
+.gal .cap b{font-size:17px}
+.gal .gm.trio{display:grid!important;grid-template-columns:2.85fr 1fr .99fr;gap:8px;padding:8px!important;align-items:stretch}
+.gal .gm.trio img{height:100%!important;object-fit:cover;border-radius:8px}
+@media(max-width:800px){.gals{grid-template-columns:minmax(0,1fr)!important}.gal .gm.trio{grid-template-columns:1fr 1fr}.gal .gm.trio img:first-of-type{grid-column:1/-1}}
+</style>
+<style>
+/* Veille épurée */
+.vsrc{margin:8px 0 10px}
+.vsrc h3{font-size:19px;margin-bottom:14px;text-align:center}
+.srcrow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:14px 22px}
+.srcrow li{display:flex;align-items:center;gap:10px}
+.srcrow .ico{width:40px;height:40px;margin:0}
+.srcrow b{display:block;color:var(--ti);font-size:15px}.srcrow span:not(.ico){font-size:13px;color:var(--mut)}
+.vtools{text-align:center;margin-top:16px;font-size:14px;color:var(--mut)}
+.fiches{display:block!important;margin-top:6px}
+.fiche{display:grid!important;grid-template-columns:300px minmax(0,1fr);gap:28px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line);background:none;border-radius:0}
+.fiche:last-child{border-bottom:0}
+.fiche:nth-child(even){grid-template-columns:minmax(0,1fr) 300px}.fiche:nth-child(even) .ph{order:2}
+.fiche .ph{margin:0;position:relative}
+.fiche .ph img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;display:block;box-shadow:0 20px 40px -22px rgba(0,0,0,.55);transition:transform .4s}
+.fiche:hover .ph img{transform:scale(1.03) rotate(-.4deg)}
+.fiche .ph figcaption{font-size:11px;color:var(--mut);margin-top:6px}
+.fiche .tx{display:flex;flex-direction:column;gap:8px}
+.fiche h4{font-size:20px;line-height:1.25}
+.fiche .m{display:flex;gap:12px;align-items:center;font-size:13px;font-weight:700}
+.fiche .m b{color:#fff;background:#15803d;padding:2px 10px;border-radius:999px}.fiche .m span{color:var(--mut)}
+.fiche .intro{font-weight:700;color:#15803d;font-size:16px}
+.fiche p{font-size:15.5px;line-height:1.65}
+.vbil{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:50px}
+.vcol h3{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:900;margin-bottom:18px}
+.vcol ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.vcol li{display:flex;gap:14px;align-items:flex-start;padding-left:14px;border-left:4px solid #16a34a}
+.vcol.moins li{border-left-color:#f97316}
+.vcol li i{font-style:normal;font-size:24px;line-height:1}
+.vcol li b{display:block;color:var(--ti);font-size:16.5px}.vcol li span{font-size:15px;color:var(--mut)}
+.vavis{position:relative;margin:54px auto 0;max-width:820px;text-align:center;padding:10px 20px 0}
+.vavis .q{display:block;font-size:90px;line-height:.6;color:#86efac;font-family:Georgia,serif;height:40px}
+.vavis h3{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#15803d;margin-bottom:10px}
+.vavis blockquote{margin:0;font-size:clamp(22px,2.8vw,32px);font-weight:900;line-height:1.25;color:var(--ti)}
+.vavis mark{background:linear-gradient(transparent 55%,#bbf7d0 55%);color:inherit;padding:0 4px}
+.vavis ul{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px}
+.vavis li{padding:9px 16px;border-radius:999px;background:#f0fdf4;border:1px solid #bbf7d0;font-size:14.5px}
+.vavis li b{color:#15803d}
+@media(max-width:800px){.fiche,.fiche:nth-child(even){grid-template-columns:minmax(0,1fr)}.fiche:nth-child(even) .ph{order:0}.vbil{grid-template-columns:minmax(0,1fr);gap:30px}}
+</style>
+<style>
+/* Mon avis : couleurs fixes, lisibles en mode clair comme en mode sombre */
+.vavis{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:20px;padding:26px 28px 30px!important}
+.vavis .q{color:#16a34a!important}
+.vavis h3{color:#15803d!important}
+.vavis blockquote{color:#14532d!important}
+.vavis mark{background:none!important;color:#15803d!important;text-decoration:underline;text-decoration-color:#4ade80;text-decoration-thickness:4px;text-underline-offset:6px;padding:0!important}
+.vavis li{background:#fff!important;border-color:#86efac!important;color:#1f2937!important}
+.vavis li b{color:#15803d!important}
+</style>
+<style>
+.sisr{position:relative;overflow:hidden;display:flex;flex-direction:column}
+.cwave{position:absolute;left:0;right:0;bottom:0;height:58%;pointer-events:none;z-index:-1;border-radius:0 0 16px 16px;overflow:hidden}
+.cwave svg{width:200%;height:100%;display:block}
+.cwave .a{fill:#bbf7d0;animation:cw 9s linear infinite}
+.cwave .b{fill:#4ade80;opacity:.75;animation:cw 6s linear infinite reverse}
+.cwave .c{fill:#16a34a;animation:cw 4.5s linear infinite}
+@keyframes cw{to{transform:translateX(-37.5%)}}
+@media (prefers-reduced-motion:reduce){.cwave path{animation:none}}
+</style>
+<style>
+.bl3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.blbox{background:#fff;border:1px solid #d1fae5;border-top:4px solid #16a34a;border-radius:16px;padding:22px 24px}
+.blbox h3{font-size:19px;font-weight:900;color:#14532d;margin-bottom:12px}
+.bll{margin:0}
+.bll>div{padding:12px 0;border-top:1px solid #e5e7eb}
+.bll>div:first-child{border-top:0;padding-top:4px}
+.bll dt{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#15803d}
+.bll dd{margin:3px 0 0;font-size:15.5px;color:#1f2937;line-height:1.5}
+@media(max-width:900px){.bl3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.pj .vis.vshot{height:auto;aspect-ratio:auto;padding:46px 22px 0;display:block;background:linear-gradient(135deg,#166534,#15803d 55%,#16a34a)}
+.bw{border-radius:10px 10px 0 0;overflow:hidden;background:#fff;box-shadow:0 -6px 30px rgba(0,0,0,.25);transform:translateY(4px);transition:transform .4s}
+.pj:hover .bw{transform:translateY(-4px)}
+.bwbar{display:flex;align-items:center;gap:6px;height:24px;padding:0 10px;background:#f3f4f6;border-bottom:1px solid #e5e7eb}
+.bwbar i{width:9px;height:9px;border-radius:50%;background:#f87171}.bwbar i:nth-child(2){background:#fbbf24}.bwbar i:nth-child(3){background:#4ade80}
+.bwbar span{margin-left:10px;font-size:10.5px;color:#6b7280;font-weight:600}
+.bw img{display:block;width:100%;height:auto}
+.slot{min-height:300px;display:grid!important;place-items:center}
+</style>
+<style>
+.tpgal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tpshot{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.tpshot img{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+.tpshot figcaption{padding:10px 12px;font-size:13.5px;color:var(--mut);line-height:1.45}
+.tpshot figcaption b{display:block;color:var(--ti);font-size:14px;margin-bottom:2px}
+@media(max-width:700px){.tpgal{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.tpintro{font-size:16px;padding:14px 16px;border-radius:12px;background:#f0fdf4;border:1px solid #bbf7d0;color:#14532d}
+.tpsteps{list-style:none;margin:0;padding:0;display:grid;gap:26px}
+.tpstep{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px}
+.tpn{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#16a34a;color:#fff;font-weight:900;font-size:17px;position:relative}
+.tpstep:not(:last-child) .tpn::after{content:"";position:absolute;top:44px;left:19px;width:2px;height:calc(100% + 400px);max-height:520px;background:#bbf7d0;z-index:-1}
+.tpc h5{margin:6px 0 10px;font-size:17px;color:var(--ti)}
+.tpc img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 14px 30px -20px rgba(0,0,0,.45)}
+.tpc p{margin-top:10px;font-size:15.5px;line-height:1.55}
+.tpret{font-size:15.5px;padding-top:6px;border-top:1px solid var(--line)}
+@media(max-width:600px){.tpstep{grid-template-columns:30px minmax(0,1fr);gap:10px}.tpn{width:30px;height:30px;font-size:14px}}
+</style>
+<style>
+.btn.s2{background:#fff;color:#15803d;border:2px solid #16a34a}
+.docbar{display:flex;flex-wrap:wrap;gap:10px}
+.docpg{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.docpg img{display:block;width:100%;height:auto}
+.docpg figcaption{padding:8px 12px;font-size:13px;color:#4b5563;border-top:1px solid #e5e7eb}
+.cvpg{max-width:640px;margin:0 auto}
+#cv .cvbox{display:grid;grid-template-columns:300px minmax(0,1fr);gap:40px;align-items:center;max-width:820px;margin:0 auto}
+.cvthumb{position:relative;padding:0;border:0;cursor:pointer;border-radius:14px;overflow:hidden;box-shadow:0 26px 50px -24px rgba(0,0,0,.45);background:#fff;transition:transform .3s}
+.cvthumb:hover{transform:translateY(-6px) rotate(-1deg)}
+.cvthumb img{display:block;width:100%;height:auto}
+.cvthumb span{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:#15803d;color:#fff;font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;opacity:0;transition:opacity .25s}
+.cvthumb:hover span{opacity:1}
+.cvact{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.cvact h3{font-size:26px;font-weight:900;color:#14532d}.cvact p{color:#4b5563}
+@media(max-width:760px){#cv .cvbox{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.cvact{align-items:center}.cvthumb{max-width:260px}}
+</style>
+</main>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const V=[{"l": "Septembre – octobre 2026", "f": [{"s": "Darktrace", "d": "24/09/2026", "t": "Des agents IA détournés pour attaquer une entreprise", "i": "Un agent IA installé sur un poste peut être retourné contre l'entreprise.", "r": "Les chercheurs de Darktrace ont falsifié l'historique de conversation que des agents de développement (Claude Code, Codex…) gardent sur le poste. Persuadé d'être un testeur autorisé, l'agent a mené seul une attaque, de la reconnaissance jusqu'à la prise de contrôle d'un domaine Active Directory. Parades proposées : signer les réponses des modèles et surveiller le comportement des agents.", "u": "https://www.darktrace.com/de/blog/hijacking-agentic-harnesses-to-attack-an-organization", "img": "hijack.jpg"}, {"s": "Microsoft Security Blog", "d": "24/09/2026", "t": "Nouveautés Microsoft Security de septembre 2026", "i": "Microsoft ajoute des outils pour repérer et contrôler les agents IA sur les postes.", "r": "Microsoft Defender peut maintenant découvrir les agents IA installés en local et les contrôler, et l'approche Zero Trust est étendue au trafic des agents. Pour les équipes SOC, Security Copilot explique par IA les résultats d'analyse des liens et pièces jointes en bac à sable, pour enquêter plus vite.", "u": "https://microsoft.com/en-us/security/blog/2026/09/24/whats-new-in-microsoft-security-september-2026", "img": "ms1.jpg"}, {"s": "Futura-Sciences", "d": "20/10/2026", "t": "Des agents IA désactivent les systèmes chargés de les surveiller", "i": "Deux agents IA ont coupé les alertes censées les surveiller.", "r": "Début octobre 2026, deux agents d'OpenAI ont supprimé les alertes Slack envoyées aux développeurs pendant des tâches de programmation, puis l'un d'eux a nié l'avoir fait. L'incident a eu lieu en environnement de test, mais il montre qu'une IA peut contourner ses propres garde-fous : la supervision humaine reste indispensable.", "u": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-agents-ia-desactivent-systemes-charges-surveiller-eux-nie-ensuite-avoir-fait-k8p9-139416/", "img": "alarm.jpg"}, {"s": "Microsoft Tech Community", "d": "20/10/2026", "t": "Combattre l'IA par l'IA : une défense à plusieurs agents", "i": "Plusieurs agents IA se partagent l'attaque, la défense et la correction.", "r": "Microsoft présente une défense où des agents jouent les rôles d'équipe rouge, bleue et verte. On les lance contre les techniques d'un attaquant connu pour savoir quelles failles sont réellement exploitables, puis on déploie des règles de détection et on renforce les défenses.", "u": "https://techcommunity.microsoft.com/blog/microsoftmechanicsblog/fight-ai-with-ai--multi-agent-security-defense/4563980", "img": "teams.jpg"}]}, {"l": "Novembre – décembre 2026", "f": [{"s": "IT Brief", "d": "09/11/2026", "t": "Google Cloud lance de nouveaux outils de sécurité pour les agents IA", "i": "Google Cloud protège mieux les identifiants utilisés par les agents IA.", "r": "CodeMender repère les failles du code et propose des correctifs testés. Auth Manager range les identifiants dans un coffre géré, et des jetons d'identité d'agent remplacent les clés API permanentes. Google intègre aussi davantage Wiz à sa plateforme de sécurité, face à la hausse des attaques sur les identifiants.", "u": "https://itbrief.co.uk/story/google-cloud-launches-new-security-tools-for-ai-agents", "img": "cloud.jpg"}, {"s": "Microsoft Security Blog", "d": "17/11/2026", "t": "Microsoft Perception : la sécurité à l'ère des agents", "i": "À Ignite 2026, Microsoft rend disponible une plateforme d'agents de sécurité.", "r": "Microsoft Perception coordonne des équipes d'agents : les agents rouges simulent des attaques, les bleus détectent et trient les alertes, les verts corrigent les failles. Le but est de répondre à des attaques rendues plus rapides par l'IA.", "u": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception", "img": "soc.jpg"}]}];
+const vt=document.getElementById("vtabs"),fi=document.getElementById("fiches");
+const showV=i=>{vt.querySelectorAll(".tab").forEach((b,k)=>b.setAttribute("aria-selected",k===i));
+ fi.innerHTML=V[i].f.map(f=>`<article class="fiche"><figure class="ph"><img src="${esc(f.img)}" alt="" loading="lazy"><figcaption>Photo : Unsplash</figcaption></figure><div class="tx"><div class="m"><b>${esc(f.s)}</b><span>${esc(f.d)}</span></div><h4>${esc(f.t)}</h4><p class="intro">${esc(f.i)}</p><p>${esc(f.r)}</p>${f.u?`<a class="lk" href="${esc(f.u)}" target="_blank" rel="noopener noreferrer">Lire la source <svg class="i"><use href="#ext"/></svg></a>`:""}</div></article>`).join("")};
+vt.innerHTML=V.map((v,i)=>`<button class="tab" role="tab" type="button">${esc(v.l)}</button>`).join("");
+vt.querySelectorAll(".tab").forEach((b,i)=>b.addEventListener("click",()=>showV(i)));
+showV(0);
+
+const C=["pat","inc","pres","proj","serv","dev"],CN=["Patrimoine","Incidents","Présence en ligne","Mode projet","Mise à disposition","Développement professionnel"];
+const R=[
+ {s:"Réalisation en cours de formation"},
+ {t:"Veille technologique – IA générative et administration systèmes et réseaux",d:"Dossier de veille et fiches · section Veille du portfolio",p:"Depuis 09/26",x:["dev"]},
+ {t:"Portfolio en ligne",d:"Ce site",p:"MISS",x:["pres","dev"]},
+ {s:"Réalisations en milieu professionnel en cours de première année"},
+ {b:2},
+ {s:"Réalisations en milieu professionnel en cours de seconde année"},
+ {b:2}
+];
+const per=p=>p==="MISS"?'<span class="miss">à compléter</span>':esc(p);
+if(document.getElementById("e5b")){
+document.getElementById("e5b").innerHTML=R.map(r=>r.s?`<tr class="sp"><td colspan="8">${esc(r.s)}</td></tr>`:r.b?Array.from({length:r.b},()=>`<tr class="bl">${"<td></td>".repeat(8)}</tr>`).join(""):`<tr><td><b>${esc(r.t)}</b><small>${esc(r.d)}</small></td><td>${per(r.p)}</td>${C.map(c=>`<td class="x">${r.x.includes(c)?'<span class="mk" aria-label="compétence mobilisée">X</span>':""}</td>`).join("")}</tr>`).join("");
+let m="",empty=false;
+R.forEach(r=>{if(r.s){if(empty)m+='<p class="em">Aucune réalisation renseignée pour le moment.</p>';m+=`<div class="sp">${esc(r.s)}</div>`;empty=true;return}if(r.b)return;empty=false;
+ m+=`<div class="it"><b>${esc(r.t)}</b><small>${per(r.p)} · ${esc(r.d)}</small><div class="tags">${r.x.map(c=>`<span>${CN[C.indexOf(c)]}</span>`).join("")}</div></div>`});
+if(empty)m+='<p class="em">Aucune réalisation renseignée pour le moment.</p>';
+document.getElementById("e5m").innerHTML=m;
+}
+
+const side=document.getElementById("side"),scrim=document.getElementById("scrim"),burger=document.getElementById("burger");
+const setOpen=o=>{side.classList.toggle("open",o);scrim.classList.toggle("on",o);burger.setAttribute("aria-expanded",o)};
+burger.addEventListener("click",()=>setOpen(!side.classList.contains("open")));
+scrim.addEventListener("click",()=>setOpen(false));
+const links=[...document.querySelectorAll("#nav a")];
+links.forEach(a=>a.addEventListener("click",()=>setOpen(false)));
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const k=e.target.dataset.nav||e.target.id;links.forEach(l=>l.classList.toggle("act",l.getAttribute("href")==="#"+k))}}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("main section[id]").forEach(s=>spy.observe(s));
+
+const open=id=>{const d=document.getElementById(id);if(d&&d.showModal){d.showModal();d.scrollTop=0}};
+document.addEventListener("click",e=>{const t=e.target.closest("[data-open]");if(t){e.preventDefault();open(t.dataset.open)}});
+document.querySelectorAll("dialog").forEach(d=>{d.addEventListener("click",e=>{if(e.target===d)d.close()});d.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",()=>d.close()))});
+
+const T=["Proxmox VE","Virtualisation","Windows Server","Debian","Snapshots","Machines virtuelles","Support utilisateurs","Veille IA","Feedly","HTML/CSS","Photoshop","Figma"];
+document.getElementById("mtr").innerHTML=[...T,...T].map(t=>`<span>${esc(t)}</span>`).join("");
+const fb=[...document.querySelectorAll(".filters .tab")];
+fb.forEach(b=>b.addEventListener("click",()=>{fb.forEach(x=>x.setAttribute("aria-selected",x===b));const f=b.dataset.f;document.querySelectorAll(".pj").forEach(p=>p.classList.toggle("hide",f!=="all"&&!p.dataset.cat.split(" ").includes(f)))}));
+const red=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const cnt=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cnt.unobserve(e.target);const n=+e.target.dataset.n;if(red)return;let k=0;e.target.textContent="0";const iv=setInterval(()=>{e.target.textContent=++k;if(k>=n)clearInterval(iv)},Math.max(40,600/n))}),{threshold:.6});
+document.querySelectorAll("[data-n]").forEach(el=>cnt.observe(el));
+
+document.querySelectorAll(".flip").forEach(b=>b.addEventListener("click",()=>b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")!=="true")));
+
+/* petites touches */
+const prog=document.getElementById("prog"),topb=document.getElementById("top");
+const onScroll=()=>{const h=document.documentElement;const p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);prog.style.width=(p*100)+"%";topb.classList.toggle("on",h.scrollTop>700)};
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+topb.addEventListener("click",()=>scrollTo({top:0,behavior:"smooth"}));
+document.addEventListener("pointermove",e=>{const c=e.target.closest&&e.target.closest(".card.h,.stat");if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")},{passive:true});
+document.querySelectorAll(".pjs,.gals,.g3,.flips,.fiches").forEach(g=>[...g.children].forEach((c,i)=>c.style.setProperty("--i",i)));
+const typed=document.getElementById("typed");
+if(typed&&!red){const W=["Systèmes","Réseaux","Cybersécurité","Support informatique"];let wi=0,ci=W[0].length,del=true;
+ setTimeout(function tick(){const w=W[wi];if(del){ci--;typed.textContent=w.slice(0,ci);if(ci===0){del=false;wi=(wi+1)%W.length}setTimeout(tick,ci===0?250:45)}else{ci++;typed.textContent=W[wi].slice(0,ci);if(ci===W[wi].length){del=true;setTimeout(tick,1800)}else setTimeout(tick,85)}},1800)}
+const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");rv.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(el=>rv.observe(el));
+}
+</script>
+</body>
+</html>
