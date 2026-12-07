@@ -603,6 +603,31 @@ table.e5{border-collapse:collapse;width:100%;min-width:1000px;font-size:13px}
   </div>
  </div>
 </section>
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:22px;align-items:stretch}
+.cl{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.cl li{display:flex;gap:14px;align-items:center}.cl .ico{margin:0}
+.cl span{display:block;font-size:13px;color:var(--mut)}.cl b{color:var(--ti);font-size:16px;overflow-wrap:anywhere}
+.cta{display:flex;flex-direction:column;justify-content:center;gap:14px;background:linear-gradient(135deg,#16a34a,#15803d,#166534);color:#fff;border:0}
+.cta h3{color:#fff;font-size:clamp(22px,3vw,30px);font-weight:900}.cta p{color:#dcfce7}
+.cta .btn{align-self:flex-start;background:#fff;color:#14532d}
+footer{background:#14532d;color:#bbf7d0;text-align:center;padding:26px 20px;font-size:13px;line-height:1.9}footer a{color:#fff;text-decoration:none}.fnav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 20px;margin-bottom:8px;font-weight:600;font-size:14px}
+@media(max-width:900px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact" data-nav="bilan">
+ <div class="in">
+  <div class="head rv"><span class="lbl">✉️ CONTACTEZ-MOI</span><h2>Contact</h2><p>Une question sur mes réalisations ou une proposition ? Je réponds rapidement.</p></div>
+  <div class="ct">
+   <div class="card rv"><ul class="cl">
+    <li><span class="ico"><svg class="i"><use href="#user"/></svg></span><div><span>Nom</span><b>Youssef Amouch</b></div></li>
+    <li><span class="ico"><svg class="i"><use href="#mail"/></svg></span><div><span>E-mail</span><b>youssefamouch91@gmail.com</b></div></li>
+    <li><span class="ico"><svg class="i"><use href="#cap"/></svg></span><div><span>Formation</span><b>BTS SIO SISR · CFA ITIS</b></div></li>
+   </ul></div>
+   <div class="card cta rv"><h3>Travaillons ensemble</h3><p>Étudiant en BTS SIO SISR, futur technicien systèmes et réseaux.</p>
+    <a class="btn" href="mailto:youssefamouch91@gmail.com?subject=Contact%20depuis%20votre%20portfolio"><svg class="i"><use href="#mail"/></svg>Écrire un e-mail</a></div>
+  </div>
+ </div>
+</section>
 <footer><nav class="fnav"><a href="#accueil">Accueil</a><a href="#entreprise">Entreprise</a><a href="#realisations">Réalisations</a><a href="#veille">Veille</a><a href="#bilan">Bilan</a></nav><a href="mailto:youssefamouch91@gmail.com">youssefamouch91@gmail.com</a><br>© 2026 Youssef Amouch · Portfolio professionnel · BTS SIO option SISR · fait avec 💚</footer>
 <style>
 /* ===== Petites touches ===== */
@@ -770,6 +795,7 @@ html{scrollbar-color:#16a34a #f0fdf4}
 .cvact h3{font-size:26px;font-weight:900;color:#14532d}.cvact p{color:#4b5563}
 @media(max-width:760px){#cv .cvbox{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.cvact{align-items:center}.cvthumb{max-width:260px}}
 </style>
+<style>.cl .ico{display:grid!important;place-items:center;color:#fff!important;background:linear-gradient(135deg,#16a34a,#15803d)!important}</style>
 </main>
 
 <script>
