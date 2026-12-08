@@ -351,9 +351,9 @@ main{margin-left:264px}
   </div>
   <div class="pjs">
 
-   <div class="card pj ptcard rv"><div class="vis ptvis"><svg viewBox="0 0 200 120" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="70" y="10" width="60" height="34" rx="8" fill="rgba(255,255,255,.18)"/><path d="M84 27h32M100 19v16"/><rect x="14" y="78" width="54" height="30" rx="6" fill="rgba(255,255,255,.12)"/><rect x="132" y="78" width="54" height="30" rx="6" fill="rgba(255,255,255,.12)"/><path d="M100 44v14M41 78V58h118v20"/><g fill="#fff" stroke="none"><circle cx="27" cy="93" r="3"/><circle cx="39" cy="93" r="3"/><circle cx="51" cy="93" r="3"/><circle cx="145" cy="93" r="3"/><circle cx="157" cy="93" r="3"/><circle cx="169" cy="93" r="3"/></g></svg></div>
-    <div class="bd"><h3>Cisco Packet Tracer</h3><div class="tags"><span>Simulation réseau</span></div></div>
-   </div>
+   <button class="card h pj ptcard rv" type="button" data-cat="res" data-open="p-packet"><div class="vis ptvis"><svg viewBox="0 0 200 120" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="70" y="10" width="60" height="34" rx="8" fill="rgba(255,255,255,.18)"/><path d="M84 27h32M100 19v16"/><rect x="14" y="78" width="54" height="30" rx="6" fill="rgba(255,255,255,.12)"/><rect x="132" y="78" width="54" height="30" rx="6" fill="rgba(255,255,255,.12)"/><path d="M100 44v14M41 78V58h118v20"/><g fill="#fff" stroke="none"><circle cx="27" cy="93" r="3"/><circle cx="39" cy="93" r="3"/><circle cx="51" cy="93" r="3"/><circle cx="145" cy="93" r="3"/><circle cx="157" cy="93" r="3"/><circle cx="169" cy="93" r="3"/></g></svg></div>
+    <div class="bd"><h3>Cisco Packet Tracer</h3><div class="tags"><span>Simulation réseau</span></div><span class="mt" style="margin-top:8px;display:block">17/11/2026 · En formation · Projet Medilog</span></div>
+   </button>
    <button class="card h pj rv" type="button" data-cat="sys" data-open="p-proxmox">
     <div class="vis vshot"><span class="st">Terminé</span><div class="bw"><div class="bwbar"><i></i><i></i><i></i><span>Proxmox VE · nœud pve-yjj</span></div><img src="01-interface-proxmox.jpg" alt="Interface web Proxmox avec les VM du groupe" loading="lazy"></div></div>
     <div class="bd"><span class="mt">25/11/2026 · En formation · Projet Medilog · En groupe</span><h3>TP1 – Virtualisation avec Proxmox VE</h3><p>Mise en place de l'hyperviseur Medilog et création des deux premières VM : le futur contrôleur de domaine (Windows Server) et le serveur de fichiers (Debian).</p>
@@ -462,6 +462,15 @@ table.e5{border-collapse:collapse;width:100%;min-width:1000px;font-size:13px}
   <figure class="docpg"><img src="page-2.jpg" alt="Tableau de synthèse E5, page 2 : justification des compétences"><figcaption>Page 2 – Justification des compétences cochées</figcaption></figure>
  </div>
 </dialog>
+<dialog id="p-packet" aria-labelledby="t8">
+ <div class="dh"><div><p class="mt">17/11/2026 · En formation · Projet Medilog</p><h3 id="t8">TP – Réseau Medilog sur trois sites (Cisco Packet Tracer)</h3></div><button class="x" type="button" data-close aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></div>
+ <div class="db">
+  <p class="tpintro"><b>Objectif :</b> concevoir et tester sur Packet Tracer le réseau des trois sites de Medilog, avant de le mettre en place pour de vrai.</p>
+  <ol class="tpsteps"><li class="tpstep"><div class="tpn">1</div><div class="tpc"><h5>Le contexte</h5><p>Medilog a 3 sites : le siège à Melun et deux antennes, à Montereau et Fontainebleau. Au départ, le réseau n'était pas découpé et les sites n'étaient pas bien reliés. J'ai construit la maquette du réseau sur Packet Tracer.</p></div></li><li class="tpstep"><div class="tpn">2</div><div class="tpc"><h5>Le matériel</h5><p>Sur chaque site : un routeur Cisco 2911, un switch 2960 et des postes. Melun est au centre : Montereau et Fontainebleau sont reliés seulement à Melun (topologie en étoile).</p></div></li><li class="tpstep"><div class="tpn">3</div><div class="tpc"><h5>Les VLAN</h5><p>J'ai découpé chaque site en VLAN. À Melun : ADMIN, USERS, SERVEURS et DMZ. Un VLAN sépare les services sur un même switch : si un poste est infecté, il ne voit pas tout le réseau. Les ports inutilisés sont désactivés.</p></div></li><li class="tpstep"><div class="tpn">4</div><div class="tpc"><h5>Le routage entre VLAN</h5><p>Le switch est relié au routeur par un trunk, un seul câble qui transporte plusieurs VLAN. Le routeur fait communiquer les VLAN entre eux avec une sous-interface par VLAN : c'est le « router-on-a-stick ».</p></div></li><li class="tpstep"><div class="tpn">5</div><div class="tpc"><h5>La liaison entre les sites</h5><p>Melun est relié à chaque antenne par une liaison WAN. Des routes indiquent aux routeurs par où passer pour joindre les autres sites.</p></div></li><li class="tpstep"><div class="tpn">6</div><div class="tpc"><h5>Les services</h5><p>Le DHCP donne automatiquement aux PC leur adresse IP, leur passerelle et leur DNS. Le serveur de Melun héberge le DNS et le site intranet.medilog.local.</p></div></li><li class="tpstep"><div class="tpn">7</div><div class="tpc"><h5>La sécurité</h5><p>Des ACL (listes de règles) empêchent les utilisateurs d'accéder au VLAN ADMIN. Les routeurs s'administrent en SSH, qui est chiffré ; Telnet, qui envoie tout en clair, est refusé.</p></div></li><li class="tpstep"><div class="tpn">8</div><div class="tpc"><h5>Les tests et les problèmes</h5><p>J'ai fait 10 tests, tous conformes : pings, blocage vers ADMIN, page intranet, DHCP et SSH. J'ai rencontré deux problèmes : un mauvais modèle de switch posé, et des câbles branchés sur les mauvais ports. Je les ai repérés et corrigés.</p></div></li></ol>
+  <p class="tpret"><b>Ce que j'en retiens :</b> les VLAN séparent et protègent le réseau, et la simulation permet de tout tester avant de toucher au vrai matériel.</p>
+ </div>
+</dialog>
+
 <dialog id="p-proxmox" aria-labelledby="t6">
  <div class="dh"><div><p class="mt">25/11/2026 · En formation · Projet Medilog · Travail de groupe</p><h3 id="t6">TP1 – Virtualisation avec Proxmox VE</h3></div><button class="x" type="button" data-close aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></div>
  <div class="db">
@@ -796,7 +805,7 @@ html{scrollbar-color:#16a34a #f0fdf4}
 @media(max-width:760px){#cv .cvbox{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.cvact{align-items:center}.cvthumb{max-width:260px}}
 </style>
 <style>.cl .ico{display:grid!important;place-items:center;color:#fff!important;background:linear-gradient(135deg,#16a34a,#15803d)!important}</style>
-<style>.ptcard{cursor:default;display:flex;flex-direction:column}.pj .vis.ptvis{height:auto;flex:1;min-height:220px}.ptvis svg{width:55%;height:auto;max-height:70%}.ptcard .bd{flex:none}.passion+.pjs{margin-top:28px}</style>
+<style>.ptcard{display:flex;flex-direction:column}.pj .vis.ptvis{height:auto;flex:1;min-height:220px}.ptvis svg{width:55%;height:auto;max-height:70%}.ptcard .bd{flex:none}.passion+.pjs{margin-top:28px}</style>
 </main>
 
 <script>
