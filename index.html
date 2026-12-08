@@ -313,8 +313,7 @@ main{margin-left:264px}
 <section class="band" id="realisations">
  <div class="in">
   <div class="head rv"><span class="lbl">🛠️ RÉALISATIONS</span><h2>Réalisations professionnelles</h2><p>Mes projets réalisés en formation et en entreprise. Ouvrez un projet pour voir les étapes en images.</p></div>
-  <div class="anch rv"><a href="#annee1">Première année</a><a href="#annee2">Deuxième année</a><a href="#e5">Tableau de synthèse E5</a></div>
-  <h3 class="grp" id="annee1"><svg class="i"><use href="#cap"/></svg>Première année <span class="yr">2025 – 2026</span></h3>
+  <div class="anch rv"><a href="#e5">Tableau de synthèse E5</a></div>
 
 <style>
 .passion{margin-top:34px}
@@ -350,9 +349,11 @@ main{margin-left:264px}
    <a class="gal card h rv" href="photo-ziakos.jpg" target="_blank" rel="noopener"><span class="gm"><span class="st">📷 Audiovisuel</span><img src="photo-ziakos.jpg" alt="Photo Ziakos" loading="lazy" style="object-position:center"></span><span class="cap"><b>Photo Ziakos</b><span>Photographie.</span><em>Agrandir <svg class="i"><use href="#ext"/></svg></em></span></a>
    </div>
   </div>
-  <h3 class="grp" id="annee2"><svg class="i"><use href="#cap"/></svg>Deuxième année <span class="yr">2026 – 2027</span></h3>
   <div class="pjs">
 
+   <div class="card pj ptcard rv"><div class="vis ptvis"><svg viewBox="0 0 200 120" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="70" y="10" width="60" height="34" rx="8" fill="rgba(255,255,255,.18)"/><path d="M84 27h32M100 19v16"/><rect x="14" y="78" width="54" height="30" rx="6" fill="rgba(255,255,255,.12)"/><rect x="132" y="78" width="54" height="30" rx="6" fill="rgba(255,255,255,.12)"/><path d="M100 44v14M41 78V58h118v20"/><g fill="#fff" stroke="none"><circle cx="27" cy="93" r="3"/><circle cx="39" cy="93" r="3"/><circle cx="51" cy="93" r="3"/><circle cx="145" cy="93" r="3"/><circle cx="157" cy="93" r="3"/><circle cx="169" cy="93" r="3"/></g></svg></div>
+    <div class="bd"><h3>Cisco Packet Tracer</h3><div class="tags"><span>Simulation réseau</span></div></div>
+   </div>
    <button class="card h pj rv" type="button" data-cat="sys" data-open="p-proxmox">
     <div class="vis vshot"><span class="st">Terminé</span><div class="bw"><div class="bwbar"><i></i><i></i><i></i><span>Proxmox VE · nœud pve-yjj</span></div><img src="01-interface-proxmox.jpg" alt="Interface web Proxmox avec les VM du groupe" loading="lazy"></div></div>
     <div class="bd"><span class="mt">25/11/2026 · En formation · Projet Medilog · En groupe</span><h3>TP1 – Virtualisation avec Proxmox VE</h3><p>Mise en place de l'hyperviseur Medilog et création des deux premières VM : le futur contrôleur de domaine (Windows Server) et le serveur de fichiers (Debian).</p>
@@ -795,6 +796,7 @@ html{scrollbar-color:#16a34a #f0fdf4}
 @media(max-width:760px){#cv .cvbox{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.cvact{align-items:center}.cvthumb{max-width:260px}}
 </style>
 <style>.cl .ico{display:grid!important;place-items:center;color:#fff!important;background:linear-gradient(135deg,#16a34a,#15803d)!important}</style>
+<style>.ptcard{cursor:default;display:flex;flex-direction:column}.pj .vis.ptvis{height:auto;flex:1;min-height:220px}.ptvis svg{width:55%;height:auto;max-height:70%}.ptcard .bd{flex:none}.passion+.pjs{margin-top:28px}</style>
 </main>
 
 <script>
